@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081426">
+  <meta name="description" content="StreamLink — подбор и подключение услуг оператор связи в Брянской области. Интернет, телевидение и видеонаблюдение.">
+  <title>StreamLink — интернет, ТВ и видеонаблюдение</title>
+  <style>
+    :root{--bg:#071426;--panel:#10233d;--panel2:#142c4b;--blue:#36b9ff;--cyan:#69e0ff;--text:#f5f9ff;--muted:#a9bad0;--line:rgba(255,255,255,.12);--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(7,20,38,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-size:23px;font-weight:800;letter-spacing:-.7px}
+    .logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--blue),#4777ff);display:grid;place-items:center;box-shadow:0 8px 28px #1688d655}
+    .logo svg{width:24px}.links{display:flex;gap:26px;color:var(--muted);font-size:14px}.links a:hover{color:white}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:12px;padding:13px 20px;font-weight:750;background:linear-gradient(110deg,#168ee9,#36c7f5);color:#041425;cursor:pointer;box-shadow:0 10px 28px #168ee933;transition:.2s}
+    .nav-cta:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    .hero{position:relative;overflow:hidden;padding:92px 0 84px;background:radial-gradient(ellipse at 82% 30%,#1262a344,transparent 38%),radial-gradient(ellipse at 12% 90%,#145e9a30,transparent 36%)}
+    .hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #54c9ff22;border-radius:50%;right:-110px;top:40px;box-shadow:0 0 0 42px #54c9ff0a,0 0 0 88px #54c9ff08;pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center;position:relative;z-index:1}
+    .eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--cyan);font-size:13px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase}
+    .dot{width:8px;height:8px;border-radius:50%;background:#48d6ff;box-shadow:0 0 14px #48d6ff}
+    h1{font-size:clamp(42px,6vw,68px);line-height:1.04;letter-spacing:-2.7px;margin:20px 0}
+    h1 span{background:linear-gradient(90deg,#4dcaff,#8cdeff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{max-width:570px;color:var(--muted);font-size:18px;margin:0 0 30px}
+    .hero-actions{display:flex;gap:14px;flex-wrap:wrap}.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line);box-shadow:none}
+    .fine{font-size:12px;color:#8196b1;margin-top:18px;max-width:550px}
+    .visual{min-height:350px;border:1px solid #75cfff30;border-radius:28px;background:linear-gradient(145deg,#173b60aa,#0b1c33ee);padding:26px;position:relative;box-shadow:0 30px 80px #0005}
+    .visual-top{display:flex;justify-content:space-between;color:#a8c7e4;font-size:12px}.signal{display:flex;align-items:end;gap:5px;height:22px}.signal i{width:5px;border-radius:4px;background:var(--cyan);display:block}.signal i:nth-child(1){height:8px}.signal i:nth-child(2){height:13px}.signal i:nth-child(3){height:18px}.signal i:nth-child(4){height:22px}
+    .speed{margin:54px 0 8px;font-size:66px;font-weight:850;letter-spacing:-3px}.speed small{font-size:19px;color:var(--cyan);letter-spacing:0}.visual p{color:var(--muted);margin:0}
+    .orbit{position:absolute;width:120px;height:120px;border-radius:50%;right:30px;bottom:25px;border:1px solid #54c9ff55;display:grid;place-items:center;color:var(--cyan);font-size:36px;box-shadow:0 0 45px #28a9ff18}
+    .section{padding:82px 0}.section.alt{background:#0b1b30}.section-head{text-align:center;max-width:690px;margin:0 auto 42px}.kicker{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+    h2{font-size:clamp(30px,4vw,43px);line-height:1.12;letter-spacing:-1.3px;margin:10px 0 14px}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.tariff-card{background:linear-gradient(145deg,#122945,#0e2038);border:1px solid #3c668a;border-radius:20px;padding:28px;text-align:center;position:relative;overflow:hidden}.tariff-card.featured{border-color:#39bfff;box-shadow:0 16px 42px #1688d622}.tariff-speed{font-size:38px;font-weight:850;letter-spacing:-1.5px;margin:6px 0}.tariff-unit{font-size:14px;color:var(--muted)}.tariff-price{font-size:34px;font-weight:850;color:var(--cyan);margin:18px 0 20px}.tariff-price small{font-size:14px;color:var(--muted);font-weight:500}.tariff-card .btn{width:100%;padding:12px 14px}.tariff-note{text-align:center;color:var(--muted);font-size:12px;margin:20px 0 0}.card{background:linear-gradient(145deg,#122945,#0e2038);border:1px solid var(--line);border-radius:20px;padding:26px;min-height:220px}
+    .card-icon{width:48px;height:48px;border-radius:14px;background:#1a75ad35;color:var(--cyan);display:grid;place-items:center;margin-bottom:20px}.card-icon svg{width:25px;height:25px;stroke:currentColor;fill:none;stroke-width:1.8}
+    .card h3{margin:0 0 8px;font-size:20px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.benefit{padding:20px;border-radius:16px;background:#10233d;border:1px solid var(--line)}.benefit strong{display:block;font-size:16px;margin-bottom:6px}.benefit span{font-size:13px;color:var(--muted)}
+    .offer{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;background:linear-gradient(120deg,#10345a,#10223c);border:1px solid #4cbfff35;border-radius:26px;padding:38px}
+    .offer p{color:var(--muted)}.offer ul{list-style:none;padding:0;margin:20px 0}.offer li{margin:10px 0;color:#d9e8f7}.offer li:before{content:"✓";color:var(--cyan);font-weight:900;margin-right:10px}
+    .formbox{background:#08182c;border:1px solid var(--line);border-radius:18px;padding:24px}.formbox h3{margin:0 0 5px;font-size:22px}.formbox>p{font-size:13px;color:var(--muted);margin:0 0 18px}
+    label{display:block;font-size:12px;color:#b9c9dc;margin:12px 0 6px}input,select{width:100%;padding:13px 14px;background:#10243e;border:1px solid #29415e;border-radius:10px;color:white;font:inherit;outline:none}input:focus,select:focus{border-color:var(--blue)}
+    .formbox button{width:100%;margin-top:16px}.consent{font-size:11px;color:#8095af;margin-top:12px}.notice{font-size:12px;color:#f5cb83;margin-top:12px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.step{border-top:2px solid #2e9ed9;padding-top:18px}.num{font-size:12px;color:var(--cyan);font-weight:800}.step h3{margin:8px 0}.step p{color:var(--muted);font-size:14px;margin:0}
+    .faq{max-width:800px;margin:auto}.faq details{border-bottom:1px solid var(--line);padding:18px 0}.faq summary{font-weight:700;cursor:pointer}.faq details p{color:var(--muted);font-size:14px}
+    footer{border-top:1px solid var(--line);padding:32px 0;color:#93a8c1;font-size:13px}.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}.legal{max-width:780px;margin-top:18px;font-size:11px;color:#7187a2}
+    @media(max-width:800px){.links{display:none}.hero{padding:66px 0}.hero-grid{grid-template-columns:1fr;gap:35px}.visual{min-height:300px}.cards{grid-template-columns:1fr}.benefits{grid-template-columns:repeat(2,1fr)}.offer{grid-template-columns:1fr;padding:25px}.steps{grid-template-columns:1fr;gap:25px}}
+    @media(max-width:440px){.wrap{width:min(100% - 28px,1120px)}.nav{height:66px}.nav-cta{padding:10px 12px;font-size:12px}.brand{font-size:20px}.hero-actions .btn{width:100%}.benefits{grid-template-columns:1fr 1fr}.benefit{padding:15px}.speed{font-size:54px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#" aria-label="StreamLink — главная"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#041425" stroke-width="2.3" stroke-linecap="round"><path d="M3 9a13 13 0 0 1 18 0M6.5 12.5a8 8 0 0 1 11 0M10 16a3 3 0 0 1 4 0"/><circle cx="12" cy="19" r="1" fill="#041425"/></svg></span>StreamLink</a>
+    <nav class="links"><a href="#services">Услуги</a><a href="#tariffs">Тарифы</a><a href="#advantages">Преимущества</a><a href="#how">Как подключить</a><a href="#contacts">Заявка</a></nav>
+    <a class="nav-cta" href="#contacts">Оставить заявку</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Брянская область</div>
+        <h1>Связь, на которую можно <span>рассчитывать</span></h1>
+        <p class="lead">Подберём решение для дома: высокоскоростной интернет, телевидение и видеонаблюдение.</p>
+        <div class="hero-actions"><a class="btn" href="#contacts">Проверить возможность подключения</a><a class="btn secondary" href="#services">Посмотреть услуги</a></div>
+        <p class="fine">StreamLink помогает оставить заявку и подобрать услуги. Доступность, условия и итоговую стоимость подключения подтвердит оператор.</p>
+      </div>
+      <div class="visual">
+        <div class="visual-top"><span>STREAMLINK / HOME</span><span class="signal"><i></i><i></i><i></i><i></i></span></div>
+        <div class="speed">Онлайн<small> без пауз</small></div>
+        <p>Для работы, учёбы, фильмов и общения</p>
+        <div class="orbit">⌁</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Что подключаем</div><h2>Всё необходимое для вашего дома</h2><p>Поможем выбрать услуги и уточнить, какие варианты доступны по вашему адресу.</p></div>
+      <div class="cards">
+        <article class="card"><div class="card-icon"><svg viewBox="0 0 24 24"><path d="M3 9a13 13 0 0 1 18 0M6.5 12.5a8 8 0 0 1 11 0M10 16a3 3 0 0 1 4 0"/><path d="M12 19h.01"/></svg></div><h3>Домашний интернет</h3><p>Для видеосвязи, онлайн-игр, работы и просмотра контента на нескольких устройствах.</p></article>
+        <article class="card"><div class="card-icon"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="m8 3 4 3 4-3M8 22h8"/></svg></div><h3>Телевидение</h3><p>Развлечения и телеканалы для всей семьи. Состав пакета и оборудование уточняются при подборе.</p></article>
+        <article class="card"><div class="card-icon"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="13" height="10" rx="2"/><path d="m16 10 5-3v10l-5-3zM7 7V5h5v2"/></svg></div><h3>Видеонаблюдение</h3><p>Решения для контроля дома и территории. Подберём подходящий вариант под задачу.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tariffs">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Тарифы на интернет</div><h2>Выберите свою скорость</h2><p>Три варианта подключения — под разные задачи и количество устройств.</p></div>
+      <div class="cards">
+        <article class="tariff-card"><div class="kicker">Для повседневных задач</div><div class="tariff-speed">300 <span class="tariff-unit">Мбит/с</span></div><div class="tariff-price">600 ₽</div><a class="btn" href="#contacts" onclick="document.getElementById('service').value='Интернет — 300 Мбит/с за 600 ₽'">Выбрать тариф</a></article>
+        <article class="tariff-card featured"><div class="kicker">Оптимальный выбор</div><div class="tariff-speed">500 <span class="tariff-unit">Мбит/с</span></div><div class="tariff-price">675 ₽</div><a class="btn" href="#contacts" onclick="document.getElementById('service').value='Интернет — 500 Мбит/с за 675 ₽'">Выбрать тариф</a></article>
+        <article class="tariff-card"><div class="kicker">Для высокой нагрузки</div><div class="tariff-speed">800 <span class="tariff-unit">Мбит/с</span></div><div class="tariff-price">775 ₽</div><a class="btn" href="#contacts" onclick="document.getElementById('service').value='Интернет — 800 Мбит/с за 775 ₽'">Выбрать тариф</a></article>
+      </div>
+      <p class="tariff-note">Стоимость и доступность тарифа необходимо подтвердить при проверке адреса подключения.</p>
+    </div>
+  </section>
+
+  <section class="section alt" id="advantages">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Почему StreamLink</div><h2>Подключение без лишней сложности</h2><p>Помогаем разобраться в предложениях и пройти путь от заявки до подключения.</p></div>
+      <div class="benefits">
+        <div class="benefit"><strong>Подбор под адрес</strong><span>Проверим техническую возможность подключения.</span></div>
+        <div class="benefit"><strong>Несколько услуг</strong><span>Интернет, ТВ и видеонаблюдение в одном обращении.</span></div>
+        <div class="benefit"><strong>Понятная консультация</strong><span>Расскажем об условиях до оформления заявки.</span></div>
+        <div class="benefit"><strong>Поддержка на старте</strong><span>Поможем сориентироваться по дальнейшим шагам.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap offer">
+      <div>
+        <div class="kicker">Подбор подключения</div><h2>Узнайте, что доступно по вашему адресу</h2>
+        <p>Оставьте контакт и адрес — специалист уточнит возможность подключения и расскажет об актуальных предложениях.</p>
+        <ul><li>Проверка адреса</li><li>Подбор подходящих услуг</li><li>Информация об актуальных условиях</li></ul>
+      </div>
+      <div class="formbox" id="contacts">
+        <h3>Оставить заявку</h3><p>Заполните форму — она подготовит обращение на этом устройстве.</p>
+        <form id="leadForm">
+          <label for="name">ФИО</label><input id="name" name="name" autocomplete="name" placeholder="Введите фамилию, имя и отчество" required>
+          <label for="phone">Номер телефона</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" value="+7 " placeholder="+7 (___) ___-__-__" maxlength="18" required>
+          <label for="address">Адрес подключения</label><input id="address" name="address" placeholder="Город, улица, дом" required>
+          <label for="service">Что вас интересует?</label><select id="service" name="service"><option>Интернет</option><option>Интернет + телевидение</option><option>Видеонаблюдение</option><option>Несколько услуг</option><option>Нужна консультация</option></select>
+          <button class="btn" type="submit">Подготовить заявку</button>
+          <div class="consent">Нажимая кнопку, вы подтверждаете согласие на обработку данных для связи по вашему запросу. Перед публикацией подключите полноценную политику конфиденциальности и механизм получения согласия.</div>
+          <div class="notice" id="formNotice" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="how">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Всего три шага</div><h2>Как проходит подключение</h2></div>
+      <div class="steps">
+        <div class="step"><div class="num">ШАГ 01</div><h3>Оставьте заявку</h3><p>Укажите телефон и адрес, по которому требуется подключение.</p></div>
+        <div class="step"><div class="num">ШАГ 02</div><h3>Получите консультацию</h3><p>Уточним доступность услуг, тарифы, оборудование и условия.</p></div>
+        <div class="step"><div class="num">ШАГ 03</div><h3>Согласуйте подключение</h3><p>Если условия подходят, оператор согласует дальнейшие действия и дату.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Вопросы и ответы</div><h2>Что важно знать</h2></div>
+      <div class="faq">
+        <details><summary>Во всех ли населённых пунктах Брянской области доступно подключение?</summary><p>Не обязательно. Возможность подключения проверяется по конкретному адресу.</p></details>
+        <details><summary>Какие есть интернет-тарифы?</summary><p>Доступны варианты: 300 Мбит/с — 600 ₽, 500 Мбит/с — 675 ₽, 800 Мбит/с — 775 ₽. Итоговая стоимость и доступность подтверждаются при проверке адреса.</p></details>
+        <details><summary>StreamLink — самостоятельный интернет-провайдер?</summary><p>Нет. StreamLink — название проекта/партнёрской страницы для привлечения заявок. Услуги связи предоставляет соответствующий оператор оператор связи на своих условиях.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot"><a class="brand" href="#"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#041425" stroke-width="2.3" stroke-linecap="round"><path d="M3 9a13 13 0 0 1 18 0M6.5 12.5a8 8 0 0 1 11 0M10 16a3 3 0 0 1 4 0"/><circle cx="12" cy="19" r="1" fill="#041425"/></svg></span>StreamLink</a><div>Брянская область<br>Заявки на подбор подключения — через форму на сайте.</div></div>
+    <div class="legal">StreamLink — проект по подбору услуг и приёму заявок. Исполнитель услуг, юридические условия, доступность подключения и стоимость подтверждаются до заключения договора. Перед запуском укажите точные сведения о лице, принимающем заявки, добавьте политику обработки персональных данных и настройте защищённую отправку заявок.</div>
+    <div style="margin-top:18px">© <span id="year"></span> StreamLink</div>
+  </div>
+</footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const phoneInput = document.getElementById('phone');
+  function formatRussianPhone(value) {
+    let digits = value.replace(/\D/g, '');
+    if (digits.startsWith('7') || digits.startsWith('8')) digits = digits.slice(1);
+    digits = digits.slice(0, 10);
+    let result = '+7';
+    if (digits.length) result += ' (' + digits.slice(0, 3);
+    if (digits.length >= 4) result += ') ' + digits.slice(3, 6);
+    if (digits.length >= 7) result += '-' + digits.slice(6, 8);
+    if (digits.length >= 9) result += '-' + digits.slice(8, 10);
+    return result;
+  }
+  phoneInput.addEventListener('focus', function() {
+    if (!this.value.trim()) this.value = '+7 ';
+  });
+  phoneInput.addEventListener('input', function() {
+    this.value = formatRussianPhone(this.value);
+  });
+  phoneInput.addEventListener('keydown', function(e) {
+    if ((e.key === 'Backspace' || e.key === 'Delete') && this.selectionStart <= 3 && this.selectionEnd <= 3) e.preventDefault();
+  });
+  document.getElementById('leadForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const data = Object.fromEntries(new FormData(this).entries());
+    const message = `Заявка StreamLink\nФИО: ${data.name}\nТелефон: ${data.phone}\nАдрес: ${data.address}\nИнтересует: ${data.service}`;
+    document.getElementById('formNotice').textContent = 'Форма работает в демонстрационном режиме. Заявка не отправлена: перед публикацией подключите CRM, почту или серверный обработчик.';
+    console.log(message);
+  });
+</script>
+</body>
+</html>
